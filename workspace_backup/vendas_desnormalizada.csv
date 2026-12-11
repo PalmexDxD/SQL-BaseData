@@ -1,0 +1,33 @@
+NumEncomenda,DataEncomenda,NIFCliente,NomeCliente,EmailCliente,CidadeCliente,CodigoArtigo,NomeArtigo,CategoriaArtigo,PrecoUnitarioVenda,Quantidade,TaxaIVA
+E-2026-0001,2026-02-01,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-002,Rato sem fios,Informatica,24.9,1,23.0
+E-2026-0001,2026-02-01,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-007,Mug ceramic,Casa,9.9,5,13.0
+E-2026-0002,2026-02-19,444444444,Diogo Santos,diogo.santos@example.com,Braga,ART-001,Teclado mecanico,Informatica,79.9,1,23.0
+E-2026-0003,2026-04-08,555555555,Eva Ferreira,eva.ferreira@example.com,Lisboa,ART-005,Caderno A5,Papelaria,3.9,2,23.0
+E-2026-0004,2026-09-14,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-005,Caderno A5,Papelaria,3.9,4,23.0
+E-2026-0004,2026-09-14,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-003,Monitor 27 pol,Informatica,249.0,3,23.0
+E-2026-0004,2026-09-14,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-001,Teclado mecanico,Informatica,79.9,3,23.0
+E-2026-0004,2026-09-14,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-002,Rato sem fios,Informatica,24.9,2,23.0
+E-2026-0005,2026-04-25,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-001,Teclado mecanico,Informatica,79.9,4,23.0
+E-2026-0006,2026-02-12,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-007,Mug ceramic,Casa,9.9,5,13.0
+E-2026-0006,2026-02-12,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-001,Teclado mecanico,Informatica,79.9,1,23.0
+E-2026-0006,2026-02-12,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-004,Cabo USB-C 2m,Informatica,12.5,4,23.0
+E-2026-0007,2026-02-18,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-005,Caderno A5,Papelaria,3.9,1,23.0
+E-2026-0007,2026-02-18,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-002,Rato sem fios,Informatica,24.9,2,23.0
+E-2026-0007,2026-02-18,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-001,Teclado mecanico,Informatica,79.9,3,23.0
+E-2026-0008,2026-02-28,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-004,Cabo USB-C 2m,Informatica,12.5,3,23.0
+E-2026-0009,2026-08-21,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-003,Monitor 27 pol,Informatica,249.0,2,23.0
+E-2026-0009,2026-08-21,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-007,Mug ceramic,Casa,9.9,3,13.0
+E-2026-0010,2026-02-20,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-002,Rato sem fios,Informatica,24.9,4,23.0
+E-2026-0010,2026-02-20,222222222,Bruno Costa,bruno.costa@example.com,Porto,ART-004,Cabo USB-C 2m,Informatica,12.5,3,23.0
+E-2026-0011,2026-09-08,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-002,Rato sem fios,Informatica,24.9,1,23.0
+E-2026-0012,2026-06-13,333333333,Carla Pereira,carla.pereira@example.com,Coimbra,ART-002,Rato sem fios,Informatica,24.9,5,23.0
+E-2026-0013,2026-06-07,444444444,Diogo Santos,diogo.santos@example.com,Braga,ART-006,Caneta esferografica,Papelaria,1.5,2,23.0
+E-2026-0013,2026-06-07,444444444,Diogo Santos,diogo.santos@example.com,Braga,ART-004,Cabo USB-C 2m,Informatica,12.5,2,23.0
+E-2026-0013,2026-06-07,444444444,Diogo Santos,diogo.santos@example.com,Braga,ART-002,Rato sem fios,Informatica,24.9,5,23.0
+E-2026-0013,2026-06-07,444444444,Diogo Santos,diogo.santos@example.com,Braga,ART-003,Monitor 27 pol,Informatica,249.0,5,23.0
+E-2026-0014,2026-05-24,555555555,Eva Ferreira,eva.ferreira@example.com,Lisboa,ART-005,Caderno A5,Papelaria,3.9,2,23.0
+E-2026-0014,2026-05-24,555555555,Eva Ferreira,eva.ferreira@example.com,Lisboa,ART-004,Cabo USB-C 2m,Informatica,12.5,5,23.0
+E-2026-0014,2026-05-24,555555555,Eva Ferreira,eva.ferreira@example.com,Lisboa,ART-003,Monitor 27 pol,Informatica,249.0,4,23.0
+E-2026-0014,2026-05-24,555555555,Eva Ferreira,eva.ferreira@example.com,Lisboa,ART-002,Rato sem fios,Informatica,24.9,1,23.0
+E-2026-0015,2026-01-28,111111111,Ana Silva,ana.silva@example.com,Lisboa,ART-006,Caneta esferografica,Papelaria,1.5,4,23.0
+E-2026-0015,2026-01-28,111111111,Ana Silva,ana.silva@example.com,Lisboa,ART-002,Rato sem fios,Informatica,24.9,5,23.0
